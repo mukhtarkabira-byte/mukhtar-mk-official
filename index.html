@@ -5,6 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MUKHTAR MK QURAN</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#06150e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
 <style>
 body{margin:0;background:#06150e;color:white;font-family:Arial}
 header{text-align:center;padding:25px;background:#0b2417;border-bottom:2px solid #e2bd65}
@@ -21,10 +26,12 @@ footer{text-align:center;padding:25px;color:#e2bd65}
 </style>
 </head>
 <body>
+
 <header>
 <h1>MUKHTAR MK QURAN</h1>
 <p>Read • Listen • Reflect</p>
 </header>
+
 <main>
 <div class="card">
 <h2>📖 Quran Reader</h2>
@@ -37,13 +44,16 @@ footer{text-align:center;padding:25px;color:#e2bd65}
 <button onclick="loadSurah()">Open Surah</button>
 <p id="status">Loading Quran...</p>
 </div>
+
 <div class="card">
 <h2 id="title">Al-Quran</h2>
 <audio id="audio" controls></audio>
 <div id="verses"></div>
 </div>
 </main>
+
 <footer>MUKHTAR MK OFFICIAL © 2026</footer>
+
 <script>
 const API="https://api.alquran.cloud/v1";
 const select=document.getElementById("surah");
@@ -103,6 +113,7 @@ status.textContent="Surah loaded successfully.";
 status.textContent="Could not load translation. Try Arabic Only.";
 }
 }
+
 init();
 </script>
 </body>
