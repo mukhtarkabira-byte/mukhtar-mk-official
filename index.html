@@ -4,268 +4,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>MUKHTAR MK OFFICIAL</title>
+<title>MUKHTAR MK QURAN</title>
 
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-
 body{
-margin:0;
-background:#080808;
-color:white;
-font-family:Arial,sans-serif;
-text-align:center;
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#071b14;
+ color:#fff;
 }
-
 header{
-padding:25px;
-font-size:23px;
-font-weight:bold;
-letter-spacing:3px;
-color:#d6ad53;
-border-bottom:1px solid #332817;
+ background:#0c3023;
+ padding:22px;
+ text-align:center;
+ border-bottom:2px solid #d6ad53;
 }
-
-nav{
-padding:15px;
-background:#111;
-}
-
-nav a{
-margin:5px;
-font-size:12px;
-}
-
+header h1{color:#e7c36a;margin:0}
+header p{color:#ddd}
 .hero{
-padding:65px 20px;
+ text-align:center;
+ padding:35px 15px;
 }
-
-.logo{
-width:140px;
-height:140px;
-margin:auto;
-border:3px solid #d6ad53;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:50px;
-color:#d6ad53;
-box-shadow:0 0 25px #d6ad5340;
+.hero h2{color:#e7c36a;font-size:28px}
+.container{
+ max-width:800px;
+ margin:auto;
+ padding:15px;
 }
-
-h1{font-size:38px}
-.gold{color:#d6ad53}
-
-p{
-color:#ccc;
-line-height:1.8;
-}
-
-section{
-padding:45px 20px;
-}
-
 .card{
-max-width:650px;
-margin:20px auto;
-padding:25px;
-border:1px solid #4a3a20;
-border-radius:12px;
-background:#111;
+ background:#103729;
+ padding:22px;
+ border-radius:15px;
+ margin:15px 0;
+ border:1px solid #285541;
 }
-
-a{
-display:inline-block;
-color:#d6ad53;
-border:1px solid #d6ad53;
-padding:12px 18px;
-margin:8px;
-border-radius:6px;
-text-decoration:none;
-transition:.3s;
+select,button{
+ padding:13px;
+ border-radius:8px;
+ border:none;
+ margin:5px;
+ font-size:16px;
 }
-
-a:hover{
-background:#d6ad53;
-color:#080808;
+select{width:100%;background:#fff}
+button{
+ background:#d6ad53;
+ color:#102218;
+ font-weight:bold;
+ cursor:pointer;
 }
-
-.gallery{
-width:100%;
-max-width:1200px;
-margin:30px auto;
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-padding:10px;
-}
-
-.gallery img{
-display:block;
-width:100%;
-height:300px;
-object-fit:cover;
-border:2px solid #3b321e;
-border-radius:12px;
-cursor:pointer;
-transition:.3s;
-}
-
-.gallery img:hover{
-border-color:#d6ad53;
-transform:scale(1.02);
-box-shadow:0 0 20px #d6ad5340;
-}
-
-#lightbox{
-display:none;
-position:fixed;
-z-index:9999;
-inset:0;
-background:rgba(0,0,0,.96);
-align-items:center;
-justify-content:center;
-padding:20px;
-}
-
-#lightbox img{
-max-width:95%;
-max-height:85vh;
-object-fit:contain;
-border:2px solid #d6ad53;
-border-radius:10px;
-}
-
-#close{
-position:absolute;
-top:15px;
-right:25px;
-font-size:40px;
-color:#d6ad53;
-cursor:pointer;
-}
-
+audio{width:100%;margin-top:15px}
 footer{
-padding:25px;
-color:#888;
-border-top:1px solid #332817;
-}
-
-@media(max-width:600px){
-h1{font-size:30px}
-.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.gallery img{height:220px}
+ text-align:center;
+ padding:25px;
+ color:#d6ad53;
 }
 </style>
 </head>
 
 <body>
 
-<header>MUKHTAR MK OFFICIAL</header>
+<header>
+<h1>MUKHTAR MK QURAN</h1>
+<p>Read • Listen • Remember Allah</p>
+</header>
 
-<nav>
-<a href="#about">ABOUT</a>
-<a href="#services">SERVICES</a>
-<a href="#gallery">GALLERY</a>
-<a href="#contact">CONTACT</a>
-</nav>
+<section class="hero">
+<h2>القرآن الكريم</h2>
+<p>Your Quran reading and listening companion</p>
+</section>
 
-<div class="hero">
-<div class="logo">MK</div>
-<h1>MUKHTAR <span class="gold">MK</span></h1>
-<p>Graphic Designer | Creative Mind | Digital Creator</p>
-<a href="#about">ABOUT ME</a>
-<a href="#gallery">MY PORTFOLIO</a>
+<div class="container">
+
+<div class="card">
+<h2>📖 Select Surah</h2>
+
+<select id="surah">
+<option value="1">Al-Fatihah</option>
+<option value="2">Al-Baqarah</option>
+<option value="3">Ali Imran</option>
+<option value="18">Al-Kahf</option>
+<option value="36">Ya-Sin</option>
+<option value="55">Ar-Rahman</option>
+<option value="67">Al-Mulk</option>
+<option value="112">Al-Ikhlas</option>
+<option value="113">Al-Falaq</option>
+<option value="114">An-Nas</option>
+</select>
+
+<button onclick="openSurah()">Read Quran</button>
 </div>
 
-<section id="about">
 <div class="card">
-<h2 class="gold">ABOUT MUKHTAR MK</h2>
+<h2>🎧 Quran Audio</h2>
+<p>Listen to Surah Al-Fatihah</p>
+
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishary_rashid_alafasy/001.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</div>
+
+<div class="card">
+<h2>🌙 About</h2>
 <p>
-Welcome to my official website. I am Mukhtar MK,
-a creative graphic designer passionate about branding,
-design and digital creativity.
+MUKHTAR MK QURAN is a Quran reading and listening
+project designed to help users connect with the Holy Quran.
 </p>
 </div>
-</section>
 
-<section id="services">
-<h2 class="gold">MY SERVICES</h2>
-<div class="card">Graphic Design & Branding</div>
-<div class="card">Logo Design</div>
-<div class="card">Digital Creativity</div>
-<div class="card">Social Media Designs</div>
-</section>
-
-<section id="gallery">
-<h2 class="gold">MY PHOTO GALLERY</h2>
-<p>Welcome to my creative world and personal portfolio.</p>
-
-<div class="gallery">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Blue%20Bokeh%20Bicycle%20Portrait-2.png" alt="Mukhtar MK portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/ChatGPT%20Image%20Sep%2020%2C%202026%2C%2003_34_43%20PM.png" alt="Creative portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Colorful%20Google%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Confident%20Portrait%20in%20Traditional%20Style.png" alt="Traditional portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261028-WA0121.jpg" alt="Mukhtar photo" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261029-WA0071.jpg" alt="Mukhtar photo" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261108-WA0003.jpg" alt="Mukhtar photo" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG_20260906_232419.jpg" alt="Mukhtar photo" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG_20260906_232436.jpg" alt="Mukhtar photo" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk%20WhatsApp%20Status%20Showcase.png" alt="WhatsApp showcase" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk_%20Confident%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk_%20Social%20Media%20Universe.png" alt="Social media artwork" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Polished%20Portrait%20in%20Traditional%20Kaftan.png" alt="Kaftan portrait" onclick="showImage(this)">
-
-<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/mk%20(1).png" alt="MK artwork" onclick="showImage(this)">
-
-</div>
-</section>
-
-<section id="contact">
-<h2 class="gold">CONNECT WITH ME</h2>
-
-<a href="https://wa.me/2348160432276" target="_blank">WhatsApp</a>
-
-<a href="https://www.facebook.com/mukhtarbabasabotela" target="_blank">Facebook</a>
-
-<a href="https://www.instagram.com/mukhtarkabir348" target="_blank">Instagram</a>
-</section>
-
-<div id="lightbox" onclick="hideImage()">
-<span id="close">&times;</span>
-<img id="largeImage" src="" alt="Expanded photo">
 </div>
 
 <footer>
-© 2026 MUKHTAR MK OFFICIAL<br>
-Designed with creativity
+MUKHTAR MK OFFICIAL © 2026
 </footer>
 
 <script>
-function showImage(img){
-document.getElementById("largeImage").src=img.src;
-document.getElementById("lightbox").style.display="flex";
-}
-
-function hideImage(){
-document.getElementById("lightbox").style.display="none";
-document.getElementById("largeImage").src="";
+function openSurah(){
+ const number=document.getElementById("surah").value;
+ window.open("https://quran.com/"+number,"_blank");
 }
 </script>
 
