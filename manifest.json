@@ -1,0 +1,13 @@
+{
+  "background_color": "#06150e",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "MUKHTAR MK QURAN",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "MK QURAN",
+  "start_url": "/",
+  "theme_color": "#06150e",
+  "id": "mk-quran",
+  "description": "Read the Holy Quran with Arabic, Hausa and English translation, and audio recitation."
+}
