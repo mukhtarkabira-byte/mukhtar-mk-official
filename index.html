@@ -1,49 +1,158 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MUKHTAR MK OFFICIAL</title>
+
 <style>
-body{margin:0;background:#080808;color:white;font-family:Arial;text-align:center}
-header{padding:25px;color:#d6ad53;font-size:25px;font-weight:bold}
-.hero{padding:70px 20px}
-.logo{border:3px solid #d6ad53;border-radius:50%;width:140px;height:140px;display:flex;align-items:center;justify-content:center;margin:auto;font-size:50px;color:#d6ad53}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:#080808;color:white;
+  font-family:Arial,sans-serif;text-align:center
+}
+header{
+  padding:22px;color:#d6ad53;font-size:24px;
+  font-weight:bold;letter-spacing:2px;
+  border-bottom:1px solid #292216
+}
+nav{padding:12px}
+nav a{font-size:13px}
+.hero{padding:65px 20px}
+.logo{
+  border:3px solid #d6ad53;border-radius:50%;
+  width:140px;height:140px;display:flex;
+  align-items:center;justify-content:center;
+  margin:auto;font-size:50px;color:#d6ad53;
+  box-shadow:0 0 25px #d6ad5330
+}
 h1{font-size:38px}
 .gold{color:#d6ad53}
 p{color:#ccc;line-height:1.8}
-section{padding:40px 20px}
-.card{border:1px solid #444;border-radius:12px;padding:25px;margin:20px auto;max-width:600px}
-a{display:inline-block;color:#d6ad53;border:1px solid #d6ad53;padding:12px 18px;margin:8px;text-decoration:none;border-radius:6px}
-footer{padding:25px;color:#888}
+section{padding:45px 20px}
+.card{
+  border:1px solid #444;border-radius:12px;
+  padding:25px;margin:20px auto;max-width:600px;
+  background:#101010
+}
+a{
+  display:inline-block;color:#d6ad53;
+  border:1px solid #d6ad53;padding:12px 18px;
+  margin:8px;text-decoration:none;border-radius:6px;
+  transition:.3s
+}
+a:hover{background:#d6ad53;color:#080808}
+.gallery{
+  max-width:1200px;margin:30px auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;padding:10px
+}
+.gallery img{
+  width:100%;height:280px;object-fit:cover;
+  border:1px solid #3b321e;border-radius:12px;
+  cursor:pointer;transition:.3s
+}
+.gallery img:hover{
+  transform:scale(1.03);border:2px solid #d6ad53;
+  box-shadow:0 0 20px #d6ad5330
+}
+#lightbox{
+  display:none;position:fixed;z-index:999;
+  inset:0;background:rgba(0,0,0,.95);
+  align-items:center;justify-content:center;padding:20px
+}
+#lightbox img{
+  max-width:95%;max-height:90vh;
+  border:2px solid #d6ad53;border-radius:10px
+}
+#close{
+  position:absolute;top:20px;right:25px;
+  font-size:35px;color:#d6ad53;cursor:pointer
+}
+footer{padding:25px;color:#888;border-top:1px solid #292216}
 </style>
 </head>
+
 <body>
+
 <header>MUKHTAR MK OFFICIAL</header>
+
+<nav>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
 <div class="hero">
-<div class="logo">MK</div>
-<h1>MUKHTAR <span class="gold">MK</span></h1>
-<p>Graphic Designer | Creative Mind | Digital Creator</p>
-<a href="#about">ABOUT ME</a>
+  <div class="logo">MK</div>
+  <h1>MUKHTAR <span class="gold">MK</span></h1>
+  <p>Graphic Designer | Creative Mind | Digital Creator</p>
+  <a href="#about">ABOUT ME</a>
+  <a href="#gallery">VIEW MY WORK</a>
 </div>
+
 <section id="about">
-<div class="card">
-<h2 class="gold">ABOUT MUKHTAR MK</h2>
-<p>Welcome to my official website. I am Mukhtar MK, a creative graphic designer passionate about branding, design and digital creativity.</p>
+  <div class="card">
+    <h2 class="gold">ABOUT MUKHTAR MK</h2>
+    <p>Welcome to my official website. I am Mukhtar MK, a creative graphic designer passionate about branding, design and digital creativity.</p>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="gold">MY SERVICES</h2>
+  <div class="card">Graphic Design & Branding</div>
+  <div class="card">Logo Design</div>
+  <div class="card">Digital Creativity</div>
+</section>
+
+<section id="gallery">
+  <h2 class="gold">MY PHOTO GALLERY</h2>
+  <p>Welcome to my personal photo collection.</p>
+
+  <div class="gallery">
+    <img src="Blue%20Bokeh%20Bicycle%20Portrait-2.png" alt="Mukhtar MK portrait" onclick="showImage(this)">
+    <img src="ChatGPT%20Image%20Sep%2020%2C%202026%2C%2003_34_43%20PM.png" alt="Mukhtar MK creative portrait" onclick="showImage(this)">
+    <img src="Colorful%20Google%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
+    <img src="Confident%20Portrait%20in%20Traditional%20Style.png" alt="Traditional portrait" onclick="showImage(this)">
+    <img src="IMG-20261028-WA0121.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
+    <img src="IMG-20261029-WA0071.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
+    <img src="IMG-20261108-WA0003.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
+    <img src="IMG_20260906_232419.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
+    <img src="IMG_20260906_232436.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
+    <img src="Mukhtar%20Mk%20WhatsApp%20Status%20Showcase.png" alt="WhatsApp status showcase" onclick="showImage(this)">
+    <img src="Mukhtar%20Mk_%20Confident%20Studio%20Portrait.png" alt="Confident studio portrait" onclick="showImage(this)">
+    <img src="Mukhtar%20Mk_%20Social%20Media%20Universe.png" alt="Social media creative" onclick="showImage(this)">
+    <img src="Polished%20Portrait%20in%20Traditional%20Kaftan.png" alt="Traditional kaftan portrait" onclick="showImage(this)">
+    <img src="mk%20(1).png" alt="MK artwork" onclick="showImage(this)">
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="gold">CONNECT WITH ME</h2>
+  <a href="https://wa.me/2348160432276" target="_blank">WhatsApp</a>
+  <a href="https://www.facebook.com/mukhtarbabasabotela" target="_blank">Facebook</a>
+  <a href="https://www.instagram.com/mukhtarkabir348" target="_blank">Instagram</a>
+</section>
+
+<div id="lightbox" onclick="hideImage()">
+  <span id="close">&times;</span>
+  <img id="largeImage" src="" alt="Enlarged gallery photo">
 </div>
-</section>
-<section>
-<h2 class="gold">MY SERVICES</h2>
-<div class="card">Graphic Design & Branding</div>
-<div class="card">Logo Design</div>
-<div class="card">Digital Creativity</div>
-</section>
-<section>
-<h2 class="gold">CONNECT WITH ME</h2>
-<a href="https://wa.me/2348160432276">WhatsApp</a>
-<a href="https://www.facebook.com/mukhtarbabasabotela">Facebook</a>
-<a href="https://www.instagram.com/mukhtarkabir348/">Instagram</a>
-</section>
-<footer>© 2026 MUKHTAR MK OFFICIAL</footer>
+
+<footer>© 2026 MUKHTAR MK OFFICIAL | Designed with creativity</footer>
+
+<script>
+function showImage(img){
+  document.getElementById("largeImage").src=img.src;
+  document.getElementById("lightbox").style.display="flex";
+}
+function hideImage(){
+  document.getElementById("lightbox").style.display="none";
+}
+</script>
+
 </body>
 </html>
