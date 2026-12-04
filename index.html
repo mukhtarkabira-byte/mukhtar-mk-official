@@ -4,74 +4,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>MUKHTAR MK OFFICIAL</title>
 
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+
 body{
-  margin:0;background:#080808;color:white;
-  font-family:Arial,sans-serif;text-align:center
+margin:0;
+background:#080808;
+color:white;
+font-family:Arial,sans-serif;
+text-align:center;
 }
+
 header{
-  padding:22px;color:#d6ad53;font-size:24px;
-  font-weight:bold;letter-spacing:2px;
-  border-bottom:1px solid #292216
+padding:25px;
+font-size:23px;
+font-weight:bold;
+letter-spacing:3px;
+color:#d6ad53;
+border-bottom:1px solid #332817;
 }
-nav{padding:12px}
-nav a{font-size:13px}
-.hero{padding:65px 20px}
+
+nav{
+padding:15px;
+background:#111;
+}
+
+nav a{
+margin:5px;
+font-size:12px;
+}
+
+.hero{
+padding:65px 20px;
+}
+
 .logo{
-  border:3px solid #d6ad53;border-radius:50%;
-  width:140px;height:140px;display:flex;
-  align-items:center;justify-content:center;
-  margin:auto;font-size:50px;color:#d6ad53;
-  box-shadow:0 0 25px #d6ad5330
+width:140px;
+height:140px;
+margin:auto;
+border:3px solid #d6ad53;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:50px;
+color:#d6ad53;
+box-shadow:0 0 25px #d6ad5340;
 }
+
 h1{font-size:38px}
 .gold{color:#d6ad53}
-p{color:#ccc;line-height:1.8}
-section{padding:45px 20px}
+
+p{
+color:#ccc;
+line-height:1.8;
+}
+
+section{
+padding:45px 20px;
+}
+
 .card{
-  border:1px solid #444;border-radius:12px;
-  padding:25px;margin:20px auto;max-width:600px;
-  background:#101010
+max-width:650px;
+margin:20px auto;
+padding:25px;
+border:1px solid #4a3a20;
+border-radius:12px;
+background:#111;
 }
+
 a{
-  display:inline-block;color:#d6ad53;
-  border:1px solid #d6ad53;padding:12px 18px;
-  margin:8px;text-decoration:none;border-radius:6px;
-  transition:.3s
+display:inline-block;
+color:#d6ad53;
+border:1px solid #d6ad53;
+padding:12px 18px;
+margin:8px;
+border-radius:6px;
+text-decoration:none;
+transition:.3s;
 }
-a:hover{background:#d6ad53;color:#080808}
+
+a:hover{
+background:#d6ad53;
+color:#080808;
+}
+
 .gallery{
-  max-width:1200px;margin:30px auto;
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;padding:10px
+width:100%;
+max-width:1200px;
+margin:30px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:10px;
 }
+
 .gallery img{
-  width:100%;height:280px;object-fit:cover;
-  border:1px solid #3b321e;border-radius:12px;
-  cursor:pointer;transition:.3s
+display:block;
+width:100%;
+height:300px;
+object-fit:cover;
+border:2px solid #3b321e;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
 }
+
 .gallery img:hover{
-  transform:scale(1.03);border:2px solid #d6ad53;
-  box-shadow:0 0 20px #d6ad5330
+border-color:#d6ad53;
+transform:scale(1.02);
+box-shadow:0 0 20px #d6ad5340;
 }
+
 #lightbox{
-  display:none;position:fixed;z-index:999;
-  inset:0;background:rgba(0,0,0,.95);
-  align-items:center;justify-content:center;padding:20px
+display:none;
+position:fixed;
+z-index:9999;
+inset:0;
+background:rgba(0,0,0,.96);
+align-items:center;
+justify-content:center;
+padding:20px;
 }
+
 #lightbox img{
-  max-width:95%;max-height:90vh;
-  border:2px solid #d6ad53;border-radius:10px
+max-width:95%;
+max-height:85vh;
+object-fit:contain;
+border:2px solid #d6ad53;
+border-radius:10px;
 }
+
 #close{
-  position:absolute;top:20px;right:25px;
-  font-size:35px;color:#d6ad53;cursor:pointer
+position:absolute;
+top:15px;
+right:25px;
+font-size:40px;
+color:#d6ad53;
+cursor:pointer;
 }
-footer{padding:25px;color:#888;border-top:1px solid #292216}
+
+footer{
+padding:25px;
+color:#888;
+border-top:1px solid #332817;
+}
+
+@media(max-width:600px){
+h1{font-size:30px}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gallery img{height:220px}
+}
 </style>
 </head>
 
@@ -87,70 +174,98 @@ footer{padding:25px;color:#888;border-top:1px solid #292216}
 </nav>
 
 <div class="hero">
-  <div class="logo">MK</div>
-  <h1>MUKHTAR <span class="gold">MK</span></h1>
-  <p>Graphic Designer | Creative Mind | Digital Creator</p>
-  <a href="#about">ABOUT ME</a>
-  <a href="#gallery">VIEW MY WORK</a>
+<div class="logo">MK</div>
+<h1>MUKHTAR <span class="gold">MK</span></h1>
+<p>Graphic Designer | Creative Mind | Digital Creator</p>
+<a href="#about">ABOUT ME</a>
+<a href="#gallery">MY PORTFOLIO</a>
 </div>
 
 <section id="about">
-  <div class="card">
-    <h2 class="gold">ABOUT MUKHTAR MK</h2>
-    <p>Welcome to my official website. I am Mukhtar MK, a creative graphic designer passionate about branding, design and digital creativity.</p>
-  </div>
+<div class="card">
+<h2 class="gold">ABOUT MUKHTAR MK</h2>
+<p>
+Welcome to my official website. I am Mukhtar MK,
+a creative graphic designer passionate about branding,
+design and digital creativity.
+</p>
+</div>
 </section>
 
 <section id="services">
-  <h2 class="gold">MY SERVICES</h2>
-  <div class="card">Graphic Design & Branding</div>
-  <div class="card">Logo Design</div>
-  <div class="card">Digital Creativity</div>
+<h2 class="gold">MY SERVICES</h2>
+<div class="card">Graphic Design & Branding</div>
+<div class="card">Logo Design</div>
+<div class="card">Digital Creativity</div>
+<div class="card">Social Media Designs</div>
 </section>
 
 <section id="gallery">
-  <h2 class="gold">MY PHOTO GALLERY</h2>
-  <p>Welcome to my personal photo collection.</p>
+<h2 class="gold">MY PHOTO GALLERY</h2>
+<p>Welcome to my creative world and personal portfolio.</p>
 
-  <div class="gallery">
-    <img src="Blue%20Bokeh%20Bicycle%20Portrait-2.png" alt="Mukhtar MK portrait" onclick="showImage(this)">
-    <img src="ChatGPT%20Image%20Sep%2020%2C%202026%2C%2003_34_43%20PM.png" alt="Mukhtar MK creative portrait" onclick="showImage(this)">
-    <img src="Colorful%20Google%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
-    <img src="Confident%20Portrait%20in%20Traditional%20Style.png" alt="Traditional portrait" onclick="showImage(this)">
-    <img src="IMG-20261028-WA0121.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
-    <img src="IMG-20261029-WA0071.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
-    <img src="IMG-20261108-WA0003.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
-    <img src="IMG_20260906_232419.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
-    <img src="IMG_20260906_232436.jpg" alt="Mukhtar MK photo" onclick="showImage(this)">
-    <img src="Mukhtar%20Mk%20WhatsApp%20Status%20Showcase.png" alt="WhatsApp status showcase" onclick="showImage(this)">
-    <img src="Mukhtar%20Mk_%20Confident%20Studio%20Portrait.png" alt="Confident studio portrait" onclick="showImage(this)">
-    <img src="Mukhtar%20Mk_%20Social%20Media%20Universe.png" alt="Social media creative" onclick="showImage(this)">
-    <img src="Polished%20Portrait%20in%20Traditional%20Kaftan.png" alt="Traditional kaftan portrait" onclick="showImage(this)">
-    <img src="mk%20(1).png" alt="MK artwork" onclick="showImage(this)">
-  </div>
+<div class="gallery">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Blue%20Bokeh%20Bicycle%20Portrait-2.png" alt="Mukhtar MK portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/ChatGPT%20Image%20Sep%2020%2C%202026%2C%2003_34_43%20PM.png" alt="Creative portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Colorful%20Google%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Confident%20Portrait%20in%20Traditional%20Style.png" alt="Traditional portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261028-WA0121.jpg" alt="Mukhtar photo" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261029-WA0071.jpg" alt="Mukhtar photo" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG-20261108-WA0003.jpg" alt="Mukhtar photo" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG_20260906_232419.jpg" alt="Mukhtar photo" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/IMG_20260906_232436.jpg" alt="Mukhtar photo" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk%20WhatsApp%20Status%20Showcase.png" alt="WhatsApp showcase" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk_%20Confident%20Studio%20Portrait.png" alt="Studio portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Mukhtar%20Mk_%20Social%20Media%20Universe.png" alt="Social media artwork" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/Polished%20Portrait%20in%20Traditional%20Kaftan.png" alt="Kaftan portrait" onclick="showImage(this)">
+
+<img src="https://mukhtarkabira-byte.github.io/mukhtar-mk-official/mk%20(1).png" alt="MK artwork" onclick="showImage(this)">
+
+</div>
 </section>
 
 <section id="contact">
-  <h2 class="gold">CONNECT WITH ME</h2>
-  <a href="https://wa.me/2348160432276" target="_blank">WhatsApp</a>
-  <a href="https://www.facebook.com/mukhtarbabasabotela" target="_blank">Facebook</a>
-  <a href="https://www.instagram.com/mukhtarkabir348" target="_blank">Instagram</a>
+<h2 class="gold">CONNECT WITH ME</h2>
+
+<a href="https://wa.me/2348160432276" target="_blank">WhatsApp</a>
+
+<a href="https://www.facebook.com/mukhtarbabasabotela" target="_blank">Facebook</a>
+
+<a href="https://www.instagram.com/mukhtarkabir348" target="_blank">Instagram</a>
 </section>
 
 <div id="lightbox" onclick="hideImage()">
-  <span id="close">&times;</span>
-  <img id="largeImage" src="" alt="Enlarged gallery photo">
+<span id="close">&times;</span>
+<img id="largeImage" src="" alt="Expanded photo">
 </div>
 
-<footer>© 2026 MUKHTAR MK OFFICIAL | Designed with creativity</footer>
+<footer>
+© 2026 MUKHTAR MK OFFICIAL<br>
+Designed with creativity
+</footer>
 
 <script>
 function showImage(img){
-  document.getElementById("largeImage").src=img.src;
-  document.getElementById("lightbox").style.display="flex";
+document.getElementById("largeImage").src=img.src;
+document.getElementById("lightbox").style.display="flex";
 }
+
 function hideImage(){
-  document.getElementById("lightbox").style.display="none";
+document.getElementById("lightbox").style.display="none";
+document.getElementById("largeImage").src="";
 }
 </script>
 
